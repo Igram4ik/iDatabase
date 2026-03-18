@@ -9,15 +9,15 @@
 > > *maven*:
 > > ```xml
 > > <repository>
-> >     <id>iRepository [releases]</id>
-> >     <url>https://repo.igrammine.ru/releases/</url>
+> >     <name>iRepository [snapshots]</name>
+> >     <url>https://repo.igrammine.ru/snapshots/</url>
 > > </repository>
 > > ```
 > > or *gradle*:
 > > ```kotlin
 > > maven {
-> >     name = "iRepository [releases]"
-> >     url = uri("https://repo.igrammine.ru/releases")
+> >     name = "iRepository [snapshots]"
+> >     url = uri("https://repo.igrammine.ru/snapshots/")
 > > }
 > > ```
 > 
