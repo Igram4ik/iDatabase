@@ -10,6 +10,19 @@
 
     <description>A special database class for project issues on HikariCP.</description>
 
+    <distributionManagement>
+        <repository>
+            <id>iRepository-releases</id>
+            <name>iRepository [Releases]</name>
+            <url>https://repo.igrammine.ru/repository/releases/</url>
+        </repository>
+        <snapshotRepository>
+            <id>iRepository-snapshots</id>
+            <name>iRepository [Snapshots]</name>
+            <url>https://repo.igrammine.ru/repository/snapshots/</url>
+        </snapshotRepository>
+    </distributionManagement>
+
     <developers>
         <developer>
             <id>Igram4ik</id>
